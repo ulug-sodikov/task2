@@ -1,5 +1,5 @@
-But we've wander'd mony a weary fit,
-Sin' auld lang syne.
+We've wander'd mony a weary fit, (updated by git_1)
+Auld lang syne. (updatet by git_1)
 We twa hae paidl'd in the burn,
 Frae morning sun till dine;
 But seas between us braid hae roar'd
